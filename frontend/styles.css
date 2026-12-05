@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+:root {
+  --red:#c8102e;
+  --deep:#242426;
+  --ink:#29282a;
+  --muted:#66636a;
+  --cream:#faf8f5;
+  --line:#e8e2dc;
+  --white:#fff
+}
+* {
+  box-sizing:border-box
+}

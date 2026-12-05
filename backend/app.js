@@ -1,1 +1,4 @@
-// start your backend for the project with this file
+const express = require('express');
+const path = require('path');
+const app = express();
+
