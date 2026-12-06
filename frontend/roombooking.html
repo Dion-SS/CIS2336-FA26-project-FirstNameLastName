@@ -11,3 +11,109 @@
     </script>
   </head>
   <body>
+    <header class = "roombooking-header">
+      <a class = "brand" href="index.html">
+        <span class = "brand-mark">
+          UH
+        </span>
+        <span>
+          Sugar Land
+        </span>
+        <br>
+        <small>
+          STUDENT CENTER
+        </small>
+      </span>
+      </a>
+      <button class = "nav-toggle" aria-expanded="false" aria-controls="primary-navigation">
+        Menu
+      </button>
+      <nav id = "primary-navigation" class = "navigation">
+        <a aria-current="page" href="index.html">
+          Home
+        </a>
+        <a href="roombooking.html">
+          Room Booking
+        </a>
+        <a href="FAQ.html">
+          FAQs
+        </a>
+        <a href="reference.html">
+          References
+        </a>
+      </nav>
+    </header>
+    <main class ="narrow page">
+      <p class="eyebrow">
+        FIND SPACE FOR YOUR IDEAS
+      </p>
+      <h1>
+        Book a Room at the UH Sugar Land Student Center
+      </h1>
+      <p class = "lead">
+        Choose a room and meeting time. Reservations are held in memory for 15 minutes while server is running
+      </p>
+      <form id = "booking-form" class="booking-form">
+        <label for ="name">
+          Name
+        </label>
+        <input id = "name" name = "name" autocomplete = "name" required minlength = "2" maxlength = "80">
+        <label for = "email">
+          UH Email
+        </label>
+        <input id = "email" name = "email" type = "email" autocomplete = "email" maxlength = "80" placeholder="you@cougarnet.uh.edu">
+        <label for = "room">
+          Room
+        </label>
+        <select id = "room" name = "room" required>
+          <option value = "">
+            Select a room
+          </option>
+          <option value = "Collab Room A">
+            Collab Room A - 4 people
+          </option>
+          <option value = "Collab Room B">
+            Collab Room B - 6 people
+          </option> 
+          <option value = "Meeting Room C">
+            Meeting Room C - 8 people
+          </option>
+          <option value = "Conference Room D">
+            Conference Room D - 12 people
+          </option>
+          <option value = "Study Room E">
+            Study Room E - 2 people
+          </option>
+        </select>
+        <label for = "date">
+          Date
+        </label>
+        <input id = "date" name = "date" type = "date" required>
+        <label for = "start time">
+          Start Time
+        </label>
+        <input id = "start-time" name = "start-time" type = "time" required>
+        <label for = "end time">
+          End Time
+        </label>
+        <input id = "end-time" name = "end-time" type = "time" required>
+        <p class = "hint">
+          Bookings must be on a future date and last at least 30 minutes.
+        </p>
+        <button class ="button" type = "submit">
+          Check Availability & Submit
+        </button>
+        <p id = booking-result class="form result" role = "status" aria-live = "polite">
+        </p>
+      </form>
+    </main>
+    <footer>
+      <span>
+        © 2026 UH Sugar Land Student Center  
+      </span>
+      <a href="reference.html">
+        Sources & AI prompts
+      </a>
+    </footer>
+  </body>
+</html>
