@@ -4,6 +4,10 @@
   "private": true,
   "description": "UH Sugar Land Student Center student web app",
   "main": "backend/app.js",
-  "scripts": { "start": "node backend/app.js" },
-  "dependencies": { "express": "^4.21.2" }
+  "scripts": {
+    "start": "node init && node backend/app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
 }

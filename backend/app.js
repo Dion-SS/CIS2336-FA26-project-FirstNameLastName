@@ -2,7 +2,7 @@ const express = require('express');
 const path = require('path');
 const app = express();
 const PORT = process.env.PORT || 8080;
-const FRONTEND = path.join(__dirname, '..', 'frontend', 'index.html')
+const FRONTEND = path.join(__dirname, '..', 'frontend');
 const rooms = new Set(['Collab Room A', 'Collab Room B', 'Meeting Room C', 'Conference Room D', 'Study Room E' ]);
 const bookings = [];
 app.use(express.json({ limit: '20kb' }));
